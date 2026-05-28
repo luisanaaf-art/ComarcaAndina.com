@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8"/>
+    <meta name="author" content="Luisana"/>
+    <title>Viaje a la Comarca Andina</title>
+    <link rel="stylesheet" type="text/css" href="comarca.css">
+    
+    <style>
+               .seccion-tarjeta {
+            opacity: 0;
+            transform: translateY(15px);
+            animation: entradaSuave 0.8s ease-out forwards;
+            transition: transform 0.4s ease, box-shadow 0.4s ease;
+        }
+
+        @keyframes entradaSuave {
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .seccion-tarjeta:nth-child(1) { animation-delay: 0.1s; }
+        .seccion-tarjeta:nth-child(2) { animation-delay: 0.3s; }
+        .seccion-tarjeta:nth-child(3) { animation-delay: 0.5s; }
+        .seccion-tarjeta:nth-child(4) { animation-delay: 0.7s; }
+
+        .seccion-tarjeta:hover {
+            transform: translateY(-5px) scale(1.02);
+            box-shadow: 0px 8px 20px rgba(0, 0, 0, 0.15);
+        }
+
+        button {
+            transition: transform 0.2s ease, background-color 0.2s ease;
+            cursor: pointer;
+        }
+
+        button:hover {
+            transform: scale(1.04);
+        }
+
+        .cabañas, .chacra, .desti, .turba {
+            transition: transform 0.3s ease;
+        }
+
+        .cabañas:hover, .chacra:hover, .desti:hover, .turba:hover {
+            transform: scale(1.02);
+        }
+    </style>
+</head>
+<body>
+
+    <header style="text-align: center;">
+        <h1><b>Viaje a la Comarca Andina</b></h1>
+    </header>
+
+
+    <div class="seccion-tarjeta" style="background-color: #e1f2ce; border:6px groove #b3987d; padding: 15px; margin-bottom: 20px;">
+        <img src="cabañas.jpg" alt="Cabañas Nosotros" class="cabañas"> 
+        
+        <p style="color: black;">
+            Realizamos un <strong>video breve</strong> <i>en donde explicamos nuestro viaje hacia la Comarca.</i>
+        </p>
+
+        <a href="https://canva.link/ge9fzwgajzdnez7">
+            <button>Video</button>
+        </a>
+    </div>
+
+    
+    <div class="seccion-tarjeta" style="background-color: #fc8383; border:6px groove #567a54; padding: 15px; margin-bottom: 20px;">
+        <img src="chacra.jpg" alt="Chacra" class="chacra">
+        
+        <p style="color: black;">
+            Visitamos la <strong>Chacra Los Retamos, en donde aprendimos sobre producción de fruta fina y alfajores. Participa la familia, ya que es una empresa familiar, y otros empleados, pero no hay muchos ya que es una zona alejada y durante el invierno se les puede dificultar ir. Otras problemáticas son la logística de venta, el cambio climático y el suelo empinado, que dificulta el cultivo.</strong> 
+            <i>presione el siguiente botón para saber más datos sobre este magnifico lugar...</i>
+        </p>
+
+        <a href="viajepagina.html">
+            <button>Voy a la página de la Chacra</button>
+        </a>
+    </div>
+
+  
+    <div class="seccion-tarjeta" style="background-color: #e0d8d1; border:6px groove #000000; padding: 15px; margin-bottom: 20px;">
+        <img src="laalazana.jpg" alt="Destilería" class="desti">
+        
+        <p style="color: black;">
+            Visitamos la <strong>destilería La Alazana</strong> 
+            <i> Ubicada en las afueras de Lago Puelo Chubut, produce botellas de whisky de manera semi-artesanal, que son vendidas en vinotecas locales o exportadas hacia otros países. La forma de difunción para su producto que usan es de boca en boca a través de las reseñas y publicaciones de personas en redes sociales, como también, brindan una visita con degustaciones a aquellos turistas que hagan una reserva con anticipación. En este apartado les mostraremos en orden los procesos más interesantes, importantes y representativos de la elaboración del producto. Presione este botón para conocer en orden los procesos más interesantes y representativos de la elaboración del producto. .</i>
+        </p>
+
+        <a href="Milo.html">
+            <button>Voy a la página de la Destilería</button>
+        </a>
+    </div>
+
+    <!-- SECCIÓN 4: TURBERA -->
+    <div class="seccion-tarjeta" style="background-color: #e1f2ce; border:6px groove #b3987d; padding: 15px; margin-bottom: 20px;">
+        <img src="turbera.jpeg" alt="Turbera" class="turba">
+        
+        <p style="color: black;">
+            Visitamos la <strong>Turbera</strong> 
+            <i>¿Qué se produce? En la turbera se produce turba y sustratos que favorecen un crecimiento saludable de las plantas y en un laboratorio aparte alimentan a bacterias benéficas, para que se reproduzcan y luego utilizarlas en fertilizantes. ¿Qué actores participan? En este lugar trabajan bioquímicos que están en el laboratorio y analizan todos los componentes químicos, también está el personal operativo que recolecta las muestras. Algunos desafíos que presentan son la contaminación, ya que al acumular sustancias tóxicas se altera su composición química y puede transformar un ecosistema. Otro problema es la necesidad de avances tecnológicos. Presione el siguiente botón para conocerla... </i>
+        </p>
+
+        <a href="trabajo.html">
+            <button>Voy a la página de la Turbera</button>
+        </a>
+    </div>
+
+    
+    <footer style="text-align: center; margin-top: 30px; padding-bottom: 20px;">
+        <img src="logopp.png" class="logo" alt="Logo" style="display: block; margin: 10px auto;">
+        <a href="https://pin.it/7KvbQgLtQ">
+            <button>Nuestras redes</button>
+        </a>
+    </footer>
+
+</body>
+</html>
